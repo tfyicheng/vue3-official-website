@@ -1,0 +1,82 @@
+# 忽略所有 .log 文件
+*.log
+
+# 忽略特定文件
+secrets.txt
+config.json
+siteinfo.js
+
+# 忽略目录
+/dist/
+/build/
+/.idea/
+/.vscode/
+/.DS_Store
+/unpackage/
+/.hbuilderx/
+
+# 忽略特定类型的文件
+*.tmp
+*.bak
+*.swp
+
+# 忽略特定环境文件
+.env
+.env.local
+.env.development
+.env.production
+
+
+# 忽略 IDE 配置文件
+unpackage/
+.hbuilderx/
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw*
+
+# 忽略操作系统生成的文件
+.DS_Store
+Thumbs.db
+
+# 忽略 npm/yarn 依赖目录
+node_modules/
+yarn.lock
+package-lock.json
+
+# 忽略日志目录
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 忽略测试生成的目录
+coverage/
+.nyc_output/
+
+# 忽略缓存目录
+.cache/
+.temp/
+
+# 忽略本地开发文件
+.local/
+*.local
+
+# 忽略压缩文件
+*.zip
+*.tar.gz
+*.rar
+
+# 忽略二进制文件
+*.exe
+*.dll
+*.so
+*.dylib
+
+# 忽略临时文件
+*.tmp
+*.temp
