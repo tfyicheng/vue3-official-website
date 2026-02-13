@@ -2,9 +2,6 @@
 *.log
 
 # 忽略特定文件
-secrets.txt
-config.json
-siteinfo.js
 
 # 忽略目录
 /dist/
@@ -19,12 +16,6 @@ siteinfo.js
 *.tmp
 *.bak
 *.swp
-
-# 忽略特定环境文件
-.env
-.env.local
-.env.development
-.env.production
 
 
 # 忽略 IDE 配置文件
@@ -44,8 +35,6 @@ Thumbs.db
 
 # 忽略 npm/yarn 依赖目录
 node_modules/
-yarn.lock
-package-lock.json
 
 # 忽略日志目录
 logs/
